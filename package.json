@@ -1,0 +1,32 @@
+{
+  "name": "reader-safari-extension",
+  "version": "1.0.0",
+  "description": "A beautiful Safari extension for saving and reading web articles in a clean, distraction-free format",
+  "main": "ReaderExtension.safariextension/reader.js",
+  "scripts": {
+    "test": "echo \"No tests yet\" && exit 0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/reader-extension.git"
+  },
+  "keywords": [
+    "safari",
+    "extension",
+    "reader",
+    "reading",
+    "articles",
+    "bookmarks",
+    "read-later",
+    "pocket-alternative",
+    "instapaper-alternative"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/yourusername/reader-extension/issues"
+  },
+  "homepage": "https://github.com/yourusername/reader-extension#readme",
+  "devDependencies": {},
+  "dependencies": {}
+}

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reader - Your Saved Articles</title>
+    <link rel="stylesheet" href="reader-styles.css">
+</head>
+<body>
+    <div class="app">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h1 class="logo">Reader</h1>
+                <div class="search-box">
+                    <input type="text" id="searchInput" placeholder="Search articles...">
+                </div>
+            </div>
+
+            <nav class="nav-tabs">
+                <button class="nav-tab active" data-view="all">All Articles</button>
+                <button class="nav-tab" data-view="tags">Browse by Tag</button>
+            </nav>
+
+            <div class="sidebar-content">
+                <!-- All Articles View -->
+                <div id="allArticlesView" class="view active">
+                    <div id="articlesList" class="articles-list">
+                        <!-- Articles will be loaded here -->
+                    </div>
+                </div>
+
+                <!-- Tags View -->
+                <div id="tagsView" class="view">
+                    <div id="tagsList" class="tags-list">
+                        <!-- Tags will be loaded here -->
+                    </div>
+                    <div id="taggedArticlesList" class="articles-list" style="margin-top: 16px;">
+                        <!-- Articles for selected tag -->
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <div id="emptyState" class="empty-state">
+                <svg width="120" height="120" viewBox="0 0 120 120" fill="none">
+                    <rect x="20" y="30" width="80" height="70" rx="4" stroke="#ddd" stroke-width="2"/>
+                    <line x1="30" y1="45" x2="90" y2="45" stroke="#ddd" stroke-width="2"/>
+                    <line x1="30" y1="55" x2="80" y2="55" stroke="#ddd" stroke-width="2"/>
+                    <line x1="30" y1="65" x2="85" y2="65" stroke="#ddd" stroke-width="2"/>
+                    <circle cx="85" cy="25" r="12" fill="#007AFF"/>
+                    <text x="85" y="30" text-anchor="middle" fill="white" font-size="20">+</text>
+                </svg>
+                <h2>No Articles Yet</h2>
+                <p>Click the Reader icon in your toolbar to save articles</p>
+            </div>
+
+            <article id="articleView" class="article-view" style="display: none;">
+                <div class="article-header">
+                    <button id="backBtn" class="back-btn">← Back</button>
+                    <div class="article-actions">
+                        <button id="deleteBtn" class="action-btn">Delete</button>
+                    </div>
+                </div>
+
+                <div class="article-content-wrapper">
+                    <header class="article-title-section">
+                        <h1 id="articleTitle"></h1>
+                        <div class="article-meta">
+                            <span id="articleAuthor"></span>
+                            <span class="separator">•</span>
+                            <span id="articleDate"></span>
+                            <span class="separator">•</span>
+                            <span id="articleReadingTime"></span>
+                        </div>
+                        <div id="articleTags" class="article-tags"></div>
+                    </header>
+
+                    <div id="articleContent" class="article-content"></div>
+
+                    <footer class="article-footer">
+                        <a id="articleOriginalLink" href="#" target="_blank" class="original-link">
+                            View Original Article →
+                        </a>
+                    </footer>
+                </div>
+            </article>
+        </main>
+    </div>
+
+    <script src="storage.js"></script>
+    <script src="tagger.js"></script>
+    <script src="reader.js"></script>
+</body>
+</html>
